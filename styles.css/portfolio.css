@@ -236,3 +236,59 @@ nav .menu a{
 .resume-card{
     max-width: 511px;
 }
+/* fifth part */
+footer{
+    margin-top: 113px;
+    background-color: #FFF8F3;
+}   
+.secton-container{
+    width:71%;
+    max-width: 1140px;
+    display: flex;
+    gap:117px;
+    padding:130px 0;
+    margin:0 auto;
+
+}
+.secton-container h2{
+    font-size: 35px;
+    font-weight: bold;
+    color: #181818;
+}
+.social p{
+    width: 562px;
+    margin-top: 20px;
+    margin-bottom: 30px;
+    font-size: 16px;
+    line-height: 28px;
+    color: #474747;
+}
+.img img{
+     margin-right: 24px; 
+}
+.form input[type="text"] {
+    margin-top: 28px;
+    border: none;
+    padding: 18px 349px 18px 30px;
+    font-size: 16px;
+    color:#757575;
+    border-radius: 5%;
+}   
+.form input[type="email"] {
+    margin-top: 24px;
+    border: none;
+    padding: 18px 349px 18px 30px;
+    font-size: 16px;
+    color:#757575;
+    border-radius: 5%;
+}
+.form textarea {
+    margin-top: 24px;
+    border: none;
+    padding: 18px 349px 18px 30px;
+    font-size: 16px;
+    color:#757575;
+    margin-bottom: 24px;
+    line-height: 28px;
+    border-radius: 5%;
+}
