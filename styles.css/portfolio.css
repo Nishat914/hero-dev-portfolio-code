@@ -179,3 +179,60 @@ nav .menu a{
     color:#757575;
     line-height: 28px;
 }
+
+/* fourth part */
+#resume{
+    text-align: center;
+    padding:130px 227px 113px 230px;
+}
+.sec-head h2{
+    font-size: 35px;
+    font-weight: bold;
+    color:#181818;
+    padding-bottom:113px ;
+}
+.Information{
+    display: flex;
+    gap: 24px;;
+    text-align: left;
+}
+.Information h2{
+    font-size: 30px;
+    font-weight: bold;
+    color:#474747;
+    padding-bottom: 30px;
+}
+.Information h4{
+    font-size: 25px;
+    font-weight: bold;
+    color:#474747;
+    padding-bottom: 16px;
+
+}
+.Information h5{
+    font-size: 20px;
+    font-weight:600;
+    color:#474747;
+    padding-bottom: 14px;
+
+}
+.Information p{
+    font-size: 16px;
+    color:#757575;
+    line-height: 28px;
+    padding-right: 47px;
+    padding-bottom: 30px;
+
+}
+.Information hr{
+    border: none;
+    height: 1px;
+    background-color: #D1D1D1;
+    margin-bottom: 30px;
+}
+#div{
+    padding-bottom: 50px;
+ }
+.resume-card{
+    max-width: 511px;
+}
